@@ -65,7 +65,7 @@
     "cordova-plugin-geniecanvas": "git+https://github.com/project-sunbird/cordova-plugin-geniecanvas.git",
     "cordova-plugin-globalization": "1.11.0",
     "cordova-plugin-imagechooser": "git+https://github.com/project-sunbird/cordova-plugin-imagechooser.git",
-    "cordova-plugin-ionic-webview": "1.2.1",
+    "cordova-plugin-ionic-webview": "2.2.0",
     "cordova-plugin-network-information": "2.0.1",
     "cordova-plugin-openrap": "git+https://github.com/project-sunbird/cordova-plugin-openrap.git",
     "cordova-plugin-qr-scanner": "git+https://github.com/project-sunbird/cordova-plugin-qr-scanner.git",
